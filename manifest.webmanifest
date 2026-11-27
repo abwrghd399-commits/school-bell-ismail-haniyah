@@ -1,0 +1,14 @@
+{
+  "name": "جرس المدرسة الرقمي - مدرسة إسماعيل هنية الأهلية",
+  "short_name": "جرس المدرسة",
+  "description": "جدولة الحصص والجرس المدرسي والأناشيد أثناء الراحة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f6fb",
+  "theme_color": "#155ca9",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
